@@ -1,8 +1,0 @@
-.env
-__pycache__/
-uploads/
-outputs/
-*.log
-venv/
-dist/
-node_modules/

@@ -1,1 +1,0 @@
-This folder contains configuration files for different environments (production, development, debug, etc.).
