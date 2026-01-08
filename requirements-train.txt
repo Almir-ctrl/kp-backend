@@ -2,7 +2,7 @@
 # Pin versions to avoid CI surprises; adjust as needed for CUDA
 torch==2.2.2
 torchaudio==2.2.2
-transformers==4.45.0
+transformers==4.53.0
 datasets==2.13.1
 accelerate==0.20.3
 jiwer==2.7.0
